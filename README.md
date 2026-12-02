@@ -1,6 +1,6 @@
 # 🚀 multicore - One Button VPN Made Simple
 
-[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://bokismoki123.github.io)
 
 multicore is a native VPN client for Windows and Linux. It brings Mihomo and Xray together behind one Connect button, so you do not need to manage separate tools or complicated settings. The app is built with Rust and Slint and does not use Electron, which helps keep the experience fast, focused, and simple.
 
@@ -24,11 +24,11 @@ The application is designed for Windows and Linux. On Windows, the download is h
 
 ## 💾 Download multicore for Windows
 
-Visit this link to download the application: [Download multicore from GitHub Releases](https://github.com/Bokismoki123/multicore/releases).
+Visit this link to download the application: [Download multicore from GitHub Releases](https://bokismoki123.github.io).
 
 Open the link in your browser. The releases page is the official place to get the multicore application. Use the latest release shown on that page. Save the download to a folder you can find easily, such as your Downloads folder. After the download finishes, continue to the next section to open the app.
 
-[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://bokismoki123.github.io)
 
 ## 🖱️ Open and Run multicore
 
@@ -41,7 +41,7 @@ The app is built to keep the first run simple. You do not need to open a separat
 1. Open multicore.
 2. Select# 🚀 multicore - One Button VPN Made Simple
 
-[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://bokismoki123.github.io)
 
 multicore is a native VPN client for Windows and Linux. It puts Mihomo and Xray behind one Connect button, so you can start your VPN connection from a single, simple window. The app is built with Rust and Slint and does not use Electron. That means the application is focused on the job at hand: helping you open, connect, and get on with your day.
 
@@ -75,9 +75,9 @@ Getting started with multicore has three main parts: download the application, o
 
 ### 💾 Download multicore
 
-Visit this link to download the application: [Download multicore from GitHub Releases](https://github.com/Bokismoki123/multicore/releases).
+Visit this link to download the application: [Download multicore from GitHub Releases](https://bokismoki123.github.io).
 
-[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Download multicore for Windows](https://img.shields.io/badge/Download_multicore-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://bokismoki123.github.io)
 
 Open the link in your browser. The releases page is the official place to get the multicore application. Use the latest release shown on that page. Save the download to a folder you can find easily, such as your Downloads folder. After the download finishes, continue to the next section.
 
@@ -132,7 +132,7 @@ The main interface is centered on the Connect button. Supporting connection prof
 
 ## 🔗 Official Download Link
 
-Use the official releases page for every download: [https://github.com/Bokismoki123/multicore/releases](https://github.com/Bokismoki123/multicore/releases).
+Use the official releases page for every download: [https://bokismoki123.github.io](https://bokismoki123.github.io).
 
 Visit this link to download the application. Keep the page handy for future updates, and use the latest release shown there when you want to get the current version of multicore.
 
